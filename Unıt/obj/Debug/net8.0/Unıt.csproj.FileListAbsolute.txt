@@ -1,0 +1,14 @@
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.AssemblyInfoInputs.cache
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.AssemblyInfo.cs
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.csproj.CoreCompileInputs.cache
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\bin\Debug\net8.0\Unıt.exe
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\bin\Debug\net8.0\Unıt.deps.json
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\bin\Debug\net8.0\Unıt.runtimeconfig.json
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\bin\Debug\net8.0\Unıt.dll
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\bin\Debug\net8.0\Unıt.pdb
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.dll
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\refint\Unıt.dll
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.pdb
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\Unıt.genruntimeconfig.cache
+C:\Users\90532\OneDrive\Masaüstü\egittimDersC#\Unıt\Unıt\obj\Debug\net8.0\ref\Unıt.dll
